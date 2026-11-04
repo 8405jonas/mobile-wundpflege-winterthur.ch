@@ -1,3 +1,4 @@
+# https://www.robotstxt.org/robotstxt.html
 User-agent: *
 Allow: /
-Sitemap: http://https://mobile-wundpflege-winterthur.ch//sitemap.xml
+Sitemap: https://mobile-wundpflege-winterthur.ch/sitemap.xml
